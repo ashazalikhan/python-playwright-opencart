@@ -1,0 +1,11 @@
+pytest
+playwright
+pytest-xdist
+allure-pytest
+pytest-rerunfailures
+openpyxl
+Faker
+python-slugify
+
+#to run all this you need
+#pip install -r requirements.txt
